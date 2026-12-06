@@ -16,7 +16,7 @@ class CipherPuzzle(EscapePuzzle):
         answer = user_answer.strip().upper()
         if self.is_correct(answer):
             self.mark_solved()
+            print("Correct!")
             return True
         else:
             return False
-        
