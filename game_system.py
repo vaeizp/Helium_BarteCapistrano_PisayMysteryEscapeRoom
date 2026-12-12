@@ -3,7 +3,7 @@ from logic_puzzle import LogicPuzzle
 from code_vault import CodeVault
 
 
-# Step 8: Create the puzzle objects
+# step 8
 cipher_terminal = CipherPuzzle()
 logic_console = LogicPuzzle()
 final_vault = CodeVault()
@@ -54,7 +54,7 @@ def view_progress():
         else:
             status = "LOCKED"
 
-        print(str(i + 1) + ". " + puzzle.get_puzzle_name() + " - " + status)
+        print(str(i + 1) + ". " + puzzle.puzzle_name() + " - " + status)
 
 # Step 12: Show incorrect attempts
 def view_attempts():
@@ -63,7 +63,7 @@ def view_attempts():
 
     for puzzle in escape_puzzles:
         attempts = puzzle.get_attempts()
-        print(puzzle.get_puzzle_name() + ": " + str(attempts))
+        print(puzzle.puzzle_name() + ": " + str(attempts))
 
         total += attempts
 
