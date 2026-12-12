@@ -22,8 +22,9 @@ class EscapePuzzle(ABC):
     def record_attempt(self):
         if self.__attempts < 3:
             self.__attempts += 1
+
     def is_locked_out(self):
-        if self.__attempts == 3 and not self.__solved:
+        if self.__attempts >= 3 and not self.__solved:
             return True
 
     @abstractmethod
