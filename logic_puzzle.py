@@ -21,3 +21,6 @@ class LogicPuzzle(EscapePuzzle):
         if self.is_correct(answer):
             self.mark_solved()
             return True
+        else:
+            self.record_attempt()
+            return False
