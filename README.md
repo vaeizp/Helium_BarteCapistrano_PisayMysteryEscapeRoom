@@ -1,3 +1,3 @@
 # Helium_BarteCapistrano_PisayMysteryEscapeRoom
 
-## LABORATORY LOCKED! What to do?!
+## LABORATORY LOCKED. Solve these puzzles to unlock the doors!
