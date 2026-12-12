@@ -15,16 +15,15 @@ class EscapePuzzle(ABC):
     
     def is_correct(self, user_answer):
         return user_answer == self.__answer
-
+    
     def mark_solved(self):
         self.__solved = True
         
     def record_attempt(self):
         if self.__attempts < 3:
             self.__attempts += 1
-
     def is_locked_out(self):
-        if self.__attempts >= 3 and not self.__solved:
+        if self.__attempts == 3 and not self.__solved:
             return True
 
     @abstractmethod
