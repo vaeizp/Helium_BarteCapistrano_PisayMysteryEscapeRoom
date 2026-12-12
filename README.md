@@ -1,3 +1,3 @@
 # Helium_BarteCapistrano_PisayMysteryEscapeRoom
 
-## LABORATORY LOCKED! What to do?!
+## Laboratory Escape Game! Where thinking meets fun!
