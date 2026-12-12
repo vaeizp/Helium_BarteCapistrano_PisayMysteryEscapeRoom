@@ -54,7 +54,7 @@ def view_progress():
         else:
             status = "LOCKED"
 
-        print(str(i + 1) + ". " + puzzle.puzzle_name() + " - " + status)
+        print(str(i + 1) + ". " + puzzle.puzzle_name + " - " + status)
 
 # Step 12: Show incorrect attempts
 def view_attempts():
@@ -63,7 +63,7 @@ def view_attempts():
 
     for puzzle in escape_puzzles:
         attempts = puzzle.get_attempts()
-        print(puzzle.puzzle_name() + ": " + str(attempts))
+        print(puzzle.puzzle_name + ": " + str(attempts))
 
         total += attempts
 
