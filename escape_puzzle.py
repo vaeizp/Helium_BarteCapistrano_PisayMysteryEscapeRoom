@@ -15,7 +15,7 @@ class EscapePuzzle(ABC):
     
     def is_correct(self, user_answer):
         return user_answer == self.__answer
-    
+
     def mark_solved(self):
         self.__solved = True
         
